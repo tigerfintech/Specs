@@ -11,7 +11,7 @@ Pod::Spec.new do |s|
   s.author = { 'Tiger Fintech' => 'ios@tigerfintech.com' }
   s.source = {
     :http => "#{artifact_base_url}/#{version}/standard-3.2.5.zip",
-    :sha256 => "2813fc02a386afc973b00c57a756ddf9ec16cc2bcdea603b322bbf2d28f6bdfa",
+    :sha256 => "63e3f3cdc91ebe2dc78bdf6e206f5ad8bed6b7c2d3fd30aa22750887b6890543",
   }
 
   s.platform = :ios, '13.0'
